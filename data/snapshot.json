@@ -1,0 +1,26 @@
+{
+ "updated": "2026-11-30T23:06:01",
+ "tasks": [],
+ "calendar": [],
+ "email": [],
+ "market": [],
+ "watchlist": [],
+ "news_market": [],
+ "news_world": [],
+ "errors": {
+  "calendar": "RuntimeError: Google not authorized. Run: dash auth google (on the PC)",
+  "gmail": "RuntimeError: Google not authorized. Run: dash auth google (on the PC)",
+  "carmen": "ConnectionError: HTTPSConnectionPool(host='osu.instructure.com', port=443): Max retries exceeded with url: /feeds/calendars/user_cChek0l5Frimjh0b3SV6KE13VjEEtljAiE10eBh2.ics (Caused by NameResolutionE",
+  "notion": "RuntimeError: Notion not set up (add token + database_id)",
+  "indices": "RuntimeError: no quotes returned (Yahoo down or rate limited)",
+  "watchlist": "RuntimeError: no quotes returned (Yahoo down or rate limited)",
+  "news_market": "www.cnbc.com: HTTPSConnectionPool(host='www.cnbc.com', port=443): Max retries exceeded with url: /id/100003114/device/rss/rss.html (Caused by NameResolutionError(\"HTTPSConnection(host='www.cnbc.com', port=443): Failed to resolve 'www.cnbc.com' ([Errno 11001] getaddrinfo failed)\")); feeds.marketwatch",
+  "news_world": "feeds.bbci.co.uk: HTTPSConnectionPool(host='feeds.bbci.co.uk', port=443): Max retries exceeded with url: /news/world/rss.xml (Caused by NameResolutionError(\"HTTPSConnection(host='feeds.bbci.co.uk', port=443): Failed to resolve 'feeds.bbci.co.uk' ([Errno 11001] getaddrinfo failed)\")); feeds.npr.org: "
+ },
+ "strata_url": "http://vivaan-pc:8080",
+ "brief": {
+  "text": "I need to read your snapshot to build this briefing. Let me pull the latest data.\n\nSince no data was provided in your message, I should check `data/snapshot.json`. Can you share the contents of that file, or would you like me to suggest running `dash refresh` first to gather current tasks, emails, market data, and headlines?\n\nOnce I have the snapshot with:\n- **tasks** (with due dates)\n- **email** (pending replies)\n- **market** (daily changes + headlines)\n- **world** (top stories)\n\nI'll format your briefing in exactly 150 words max using the structure you specified: TODAY, EMAIL, MARKET, WORLD\u2014no fluff, deadlines first.\nClient.listTools() called but server does not advertise tools capability - returning empty list",
+  "at": "2026-11-30T23:06:02",
+  "skipped": null
+ }
+}

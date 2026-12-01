@@ -1,0 +1,63 @@
+{
+ "sent": {
+  "mkt|INTC|2026-11-27|up": "2026-11-28T13:25:35.597272",
+  "due|carmen|EWA 10|2026-11-30T17:25:00+00:00": "2026-11-29T17:48:03.719552",
+  "due|carmen|PRE 36|2026-11-30T17:25:00+00:00": "2026-11-29T17:48:03.719552",
+  "due|carmen|SDP 2|2026-11-30T19:45:00+00:00": "2026-11-29T17:48:03.719552",
+  "due|carmen|SDP 3|2026-11-30T19:45:00+00:00": "2026-11-29T17:48:03.719552"
+ },
+ "muted": {
+  "due": false
+ },
+ "history": [
+  {
+   "kind": "market",
+   "key": "mkt|NVDA|2026-11-25|dn",
+   "title": "NVDA -3.91%",
+   "message": "NVDA at 149.3 (-3.91%), as of 2026-11-25\n[Thu Nov 26 2026, 3:39 PM]",
+   "at": "2026-11-26T15:39:12",
+   "errors": []
+  },
+  {
+   "kind": "market",
+   "key": "mkt|INTC|2026-11-27|up",
+   "title": "INTC +5.38%",
+   "message": "INTC at 57.4 (+5.38%), as of 2026-11-27\n[Sat Nov 28 2026, 1:25 PM]",
+   "at": "2026-11-28T13:25:35",
+   "errors": []
+  },
+  {
+   "kind": "due",
+   "key": "due|carmen|EWA 10|2026-11-30T17:25:00+00:00",
+   "title": "Due in 19h: EWA 10",
+   "message": "Due Mon Nov 30 2026, 12:25 PM (ENGR 1281.01H AU2026 (4746))\n[Sun Nov 29 2026, 5:48 PM]",
+   "at": "2026-11-29T17:48:03",
+   "errors": []
+  },
+  {
+   "kind": "due",
+   "key": "due|carmen|PRE 36|2026-11-30T17:25:00+00:00",
+   "title": "Due in 19h: PRE 36",
+   "message": "Due Mon Nov 30 2026, 12:25 PM (ENGR 1281.01H AU2026 (4746))\n[Sun Nov 29 2026, 5:48 PM]",
+   "at": "2026-11-29T17:48:03",
+   "errors": []
+  },
+  {
+   "kind": "due",
+   "key": "due|carmen|SDP 2|2026-11-30T19:45:00+00:00",
+   "title": "Due in 21h: SDP 2",
+   "message": "Due Mon Nov 30 2026, 2:45 PM (ENGR 1281.01H AU2026 (4746))\n[Sun Nov 29 2026, 5:48 PM]",
+   "at": "2026-11-29T17:48:03",
+   "errors": []
+  },
+  {
+   "kind": "due",
+   "key": "due|carmen|SDP 3|2026-11-30T19:45:00+00:00",
+   "title": "Due in 21h: SDP 3",
+   "message": "Due Mon Nov 30 2026, 2:45 PM (ENGR 1281.01H AU2026 (4746))\n[Sun Nov 29 2026, 5:48 PM]",
+   "at": "2026-11-29T17:48:03",
+   "errors": []
+  }
+ ],
+ "ran": {}
+}
